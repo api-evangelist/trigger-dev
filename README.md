@@ -66,13 +66,13 @@
 
 Trigger.dev is an open source platform for building and deploying fully-managed AI agents and background workflows in TypeScript. It provides durable task execution without timeout constraints, automatic retries, scheduled cron tasks, queues with concurrency controls, real-time observability, React hooks for streaming run status, human-in-the-loop waitpoints, batch triggering, and a comprehensive Management API. Cloud-hosted at cloud.trigger.dev and self-hostable via Docker or Fly.io.
 
-**Areas:** Developer-First · Workflow Automation · Background Jobs · Durable Execution · TypeScript · AI Agents · Real-Time · Open Source
+**Areas:** Workflow Automation · Background Jobs · Durable Execution · TypeScript · AI Agents · Real-Time · Open Source
 
 ## Trigger.dev on APIs.io
 
 Everything profiled for Trigger.dev is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trigger-dev/](https://apis.io/providers/trigger-dev/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (11)
 
 - [Trigger.dev Realtime API](https://apis.io/apis/trigger-dev/trigger-dev-realtime/) — The Trigger.dev Realtime API streams live run state and typed stream data to backend and frontend clients. Backend SDK methods include runs.subscribeToRun,…
 - [Trigger.dev Batches API](https://apis.io/apis/trigger-dev/trigger-dev-batches-api/) — Create and retrieve large-scale batch runs.
@@ -84,6 +84,7 @@ Everything profiled for Trigger.dev is published on APIs.io rather than in this 
 - [Trigger.dev Schedules API](https://apis.io/apis/trigger-dev/trigger-dev-schedules-api/) — Create and manage cron schedules with IANA timezone support.
 - [Trigger.dev Tasks API](https://apis.io/apis/trigger-dev/trigger-dev-tasks-api/) — Trigger individual or batched task runs.
 - [Trigger.dev Waitpoints API](https://apis.io/apis/trigger-dev/trigger-dev-waitpoints-api/) — Create, list, retrieve, and complete waitpoint tokens for human-in-the-loop workflows.
+- [Trigger.dev Events API](https://apis.io/apis/trigger-dev/trigger-dev-events-api/) — The Events API from Trigger.dev, for events.
 
 ### Published properties
 
@@ -93,7 +94,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Trigger Dev Agentic Access](https://apis.io/agentic-access/trigger-dev/trigger-dev-agentic-access/)
+- [Trigger.dev Agentic Access](https://apis.io/agentic-access/trigger-dev/trigger-dev-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -107,7 +108,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Trigger Dev Run Structure](https://apis.io/json-structure/trigger-dev/trigger-dev-run-structure/)
+- [Trigger.dev Run Structure](https://apis.io/json-structure/trigger-dev/trigger-dev-run-structure/)
 
 #### JSON-LD (1)
 
@@ -125,12 +126,12 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Trigger Dev Create Schedule Example](https://apis.io/examples/trigger-dev/trigger-dev-create-schedule-example/)
-- [Trigger Dev Create Waitpoint Example](https://apis.io/examples/trigger-dev/trigger-dev-create-waitpoint-example/)
-- [Trigger Dev Execute Query Example](https://apis.io/examples/trigger-dev/trigger-dev-execute-query-example/)
-- [Trigger Dev List Runs Example](https://apis.io/examples/trigger-dev/trigger-dev-list-runs-example/)
-- [Trigger Dev Retrieve Run Events Example](https://apis.io/examples/trigger-dev/trigger-dev-retrieve-run-events-example/)
-- [Trigger Dev Trigger Task Example](https://apis.io/examples/trigger-dev/trigger-dev-trigger-task-example/)
+- [Trigger.dev Create Schedule Example](https://apis.io/examples/trigger-dev/trigger-dev-create-schedule-example/)
+- [Trigger.dev Create Waitpoint Example](https://apis.io/examples/trigger-dev/trigger-dev-create-waitpoint-example/)
+- [Trigger.dev Execute Query Example](https://apis.io/examples/trigger-dev/trigger-dev-execute-query-example/)
+- [Trigger.dev List Runs Example](https://apis.io/examples/trigger-dev/trigger-dev-list-runs-example/)
+- [Trigger.dev Retrieve Run Events Example](https://apis.io/examples/trigger-dev/trigger-dev-retrieve-run-events-example/)
+- [Trigger.dev Trigger Task Example](https://apis.io/examples/trigger-dev/trigger-dev-trigger-task-example/)
 
 #### Collections (19)
 
@@ -156,6 +157,20 @@ Postman and Open Collection request collections.
 - [Trigger.dev Management Batches Tasks API](https://apis.io/collections/trigger-dev/postman-trigger-dev-tasks-api/)
 - [Trigger.dev Management Batches Waitpoints API](https://apis.io/collections/trigger-dev/postman-trigger-dev-waitpoints-api/)
 
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Trigger.dev Batches Api Phrasing Overlay](https://apis.io/overlays/trigger-dev/trigger-dev-batches-api-phrasing-overlay/)
+- [Trigger.dev Deployments Api Phrasing Overlay](https://apis.io/overlays/trigger-dev/trigger-dev-deployments-api-phrasing-overlay/)
+- [Trigger.dev Environment Variables Api Phrasing Overlay](https://apis.io/overlays/trigger-dev/trigger-dev-environment-variables-api-phrasing-overlay/)
+- [Trigger.dev Query Api Phrasing Overlay](https://apis.io/overlays/trigger-dev/trigger-dev-query-api-phrasing-overlay/)
+- [Trigger.dev Queues Api Phrasing Overlay](https://apis.io/overlays/trigger-dev/trigger-dev-queues-api-phrasing-overlay/)
+- [Trigger.dev Runs Api Phrasing Overlay](https://apis.io/overlays/trigger-dev/trigger-dev-runs-api-phrasing-overlay/)
+- [Trigger.dev Schedules Api Phrasing Overlay](https://apis.io/overlays/trigger-dev/trigger-dev-schedules-api-phrasing-overlay/)
+- [Trigger.dev Tasks Api Phrasing Overlay](https://apis.io/overlays/trigger-dev/trigger-dev-tasks-api-phrasing-overlay/)
+- [Trigger.dev Waitpoints Api Phrasing Overlay](https://apis.io/overlays/trigger-dev/trigger-dev-waitpoints-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -163,31 +178,33 @@ Spectral rulesets for the provider's contracts.
 - [Trigger.dev — jsonschema rules](https://apis.io/rules/trigger-dev/trigger-dev-jsonschema-spectral-rules/)
 - [Trigger.dev API Rules](https://apis.io/rules/trigger-dev/trigger-dev-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Trigger Dev Authentication](https://apis.io/security/trigger-dev/trigger-dev-authentication/)
-- [Trigger Dev Domain Security](https://apis.io/security/trigger-dev/trigger-dev-domain-security/)
-- [Trigger Dev Trust Center](https://apis.io/security/trigger-dev/trigger-dev-trust-center/)
+- [Trigger.dev Authentication](https://apis.io/security/trigger-dev/trigger-dev-authentication/)
+- [Trigger.dev Domain Security](https://apis.io/security/trigger-dev/trigger-dev-domain-security/)
+- [Trigger.dev Trust Center](https://apis.io/security/trigger-dev/trigger-dev-trust-center/)
+- [Trigger.dev Vulnerability Disclosure](https://apis.io/security/trigger-dev/trigger-dev-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Trigger Dev Plans Pricing](https://apis.io/plans/trigger-dev/trigger-dev-plans-pricing/)
+- [Trigger.dev Plans Pricing](https://apis.io/plans/trigger-dev/trigger-dev-plans-pricing/)
+- [Trigger.dev Price Estimates](https://apis.io/plans/trigger-dev/trigger-dev-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Trigger Dev Rate Limits](https://apis.io/rate-limits/trigger-dev/trigger-dev-rate-limits/)
+- [Trigger.dev Rate Limits](https://apis.io/rate-limits/trigger-dev/trigger-dev-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Trigger Dev Finops](https://apis.io/finops/trigger-dev/trigger-dev-finops/)
+- [Trigger.dev Finops](https://apis.io/finops/trigger-dev/trigger-dev-finops/)
 
 ## Where to find this API
 
@@ -199,22 +216,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://trigger.dev/pricing)
 - [Changelog](https://trigger.dev/changelog)
 - [Blog](https://trigger.dev/blog)
+- [Security](https://trigger.dev/security)
+- [Compliance](https://trigger.dev/security)
+- [Privacy policy](https://trigger.dev/legal/privacy)
 - [Status](https://status.trigger.dev)
 
 ## API Evangelist rating
 
-**Kin Score 52.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.2** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 69.1 |
+| Discoverability | 64.3 |
+| Contract quality | 75.2 |
 | Contract governance | 27.3 |
-| Operational transparency | 36.8 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 51.2 |
-| Access clarity | 39.5 |
+| Access clarity | 61.7 |
 
-**Agent readiness 27.9** — agent-aware
+**Agent readiness 27.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -239,8 +259,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trigger-dev/](https://apis.io/providers/trigger-dev/).
 
